@@ -17,8 +17,8 @@ NAME:        Tan Wen Zhe
 CLASS:       Full-Stack Engineer
 RANK:        3x Hackathon Winner
 UPLINK:      Sunway University // Lancaster University (CS)
-PRIMARY_ICE: JavaScript, TypeScript, Kotlin, Python
-STATUS:      [ONLINE] // jacked in
+PRIMARY_ICE: Typescript, Javascript, Golang
+STATUS:      [ONLINE] // geeked
 ```
 
 <img src="./assets/divider.svg" width="100%" alt="" />
