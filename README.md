@@ -1,5 +1,5 @@
 # 💫 Tan Wen Zhe
-## Full-Stack Engineer | 2x Hackathon Winner | CS @ Sunway & Lancaster University
+## Full-Stack Engineer | 3x Hackathon Winner | CS @ Sunway & Lancaster University
 
 ## All-Time Coding Stats:
 <!--START_SECTION:WakaAllTime-->
