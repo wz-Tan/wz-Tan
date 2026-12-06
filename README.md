@@ -135,7 +135,6 @@ Haskell          0 secs          ░░░░░░░░░░░░░░░�
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-<img src="./assets/h-stats.svg" width="100%" alt="TELEMETRY" />
 
 <div align="center">
 
@@ -143,6 +142,9 @@ Haskell          0 secs          ░░░░░░░░░░░░░░░�
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=wz-tan&label=NETRUNNERS%20DETECTED&color=FF003C&style=for-the-badge" alt="profile views" />
+
+<br/>
+<br/>
 
 </div>
 
