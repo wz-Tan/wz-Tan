@@ -139,10 +139,6 @@ Haskell          0 secs          ░░░░░░░░░░░░░░░�
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=wz-tan&show_icons=true&hide_border=false&bg_color=07050e&border_color=FF003C&title_color=FCEE09&icon_color=FF003C&text_color=02D7F2&text_bold=true&title=wz-tan%20//%20STATS" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wz-tan&layout=compact&bg_color=07050e&border_color=02D7F2&title_color=FCEE09&text_color=02D7F2&title=TOP_ICE" alt="Top languages" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=wz-tan&background=07050e&ring=FF003C&fire=FCEE09&currStreakNum=02D7F2&currStreakLabel=FCEE09&sideNums=02D7F2&sideLabels=FF003C&dates=B026FF&stroke=FF003C&border=FF003C" alt="Streak" />
 
 <br/>
 
