@@ -1,7 +1,30 @@
-# 💫 Tan Wen Zhe
-## Full-Stack Engineer | 3x Hackathon Winner | CS @ Sunway & Lancaster University
+<div align="center">
 
-## All-Time Coding Stats:
+<img src="./assets/banner.svg" alt="Tan Wen Zhe // Full-Stack Engineer" width="100%" />
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0a0a12?style=for-the-badge&logo=linkedin&logoColor=02D7F2&labelColor=0a0a12&color=02D7F2)](https://linkedin.com/in/wen-zhe-tan)
+[![Email](https://img.shields.io/badge/COMMLINK-0a0a12?style=for-the-badge&logo=gmail&logoColor=FF003C&labelColor=0a0a12&color=FF003C)](mailto:wztan.dev@gmail.com)
+![Status](https://img.shields.io/badge/STATUS-ONLINE-0a0a12?style=for-the-badge&labelColor=0a0a12&color=FCEE09)
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## `> SYSTEM_PROFILE.exe`
+
+```yaml
+NAME:        Tan Wen Zhe
+CLASS:       Full-Stack Engineer
+RANK:        3x Hackathon Winner
+UPLINK:      Sunway University // Lancaster University (CS)
+PRIMARY_ICE: JavaScript, TypeScript, Kotlin, Python
+STATUS:      [ONLINE] // jacked in
+```
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## `> ALL_TIME_NETRUN_LOG`
+
 <!--START_SECTION:WakaAllTime-->
 
 ```txt
@@ -21,7 +44,8 @@ Go                     17 hrs 49 mins  ▓░░░░░░░░░░░░�
 
 <!--END_SECTION:WakaAllTime-->
 
-## Coding Activity Past 7 Days:
+## `> LAST_7_DAYS_ACTIVITY`
+
 <!--START_SECTION:WakaWeekly-->
 
 ```txt
@@ -41,14 +65,65 @@ Haskell          0 secs          ░░░░░░░░░░░░░░░�
 
 <!--END_SECTION:WakaWeekly-->
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/wen-zhe-tan) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:wztan.dev@gmail.com) 
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![PNPM](https://img.shields.io/badge/pnpm-%234a4a4a.svg?style=for-the-badge&logo=pnpm&logoColor=f69220) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Appwrite](https://img.shields.io/badge/Appwrite-%23FD366E.svg?style=for-the-badge&logo=appwrite&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+## `> INSTALLED_CYBERWARE` (Tech Stack)
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=wz-tan&label=Profile%20views&color=0e75b6&style=flat" alt="wz-tan" /> </p>
+**Frontend**
 
+![HTML5](https://img.shields.io/badge/HTML5-0a0a12?style=for-the-badge&logo=html5&logoColor=FF003C)
+![CSS3](https://img.shields.io/badge/CSS3-0a0a12?style=for-the-badge&logo=css3&logoColor=02D7F2)
+![JavaScript](https://img.shields.io/badge/JavaScript-0a0a12?style=for-the-badge&logo=javascript&logoColor=FCEE09)
+![TypeScript](https://img.shields.io/badge/TypeScript-0a0a12?style=for-the-badge&logo=typescript&logoColor=02D7F2)
+![React](https://img.shields.io/badge/React-0a0a12?style=for-the-badge&logo=react&logoColor=02D7F2)
+![Next.js](https://img.shields.io/badge/Next.js-0a0a12?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-0a0a12?style=for-the-badge&logo=vite&logoColor=FCEE09)
+![TailwindCSS](https://img.shields.io/badge/Tailwind-0a0a12?style=for-the-badge&logo=tailwindcss&logoColor=02D7F2)
 
+**Mobile**
 
+![Kotlin](https://img.shields.io/badge/Kotlin-0a0a12?style=for-the-badge&logo=kotlin&logoColor=FF003C)
+![Dart](https://img.shields.io/badge/Dart-0a0a12?style=for-the-badge&logo=dart&logoColor=02D7F2)
+![Flutter](https://img.shields.io/badge/Flutter-0a0a12?style=for-the-badge&logo=flutter&logoColor=02D7F2)
+![React Native](https://img.shields.io/badge/React_Native-0a0a12?style=for-the-badge&logo=react&logoColor=02D7F2)
+![Expo](https://img.shields.io/badge/Expo-0a0a12?style=for-the-badge&logo=expo&logoColor=white)
 
+**Backend & APIs**
+
+![Java](https://img.shields.io/badge/Java-0a0a12?style=for-the-badge&logo=openjdk&logoColor=FF003C)
+![Python](https://img.shields.io/badge/Python-0a0a12?style=for-the-badge&logo=python&logoColor=FCEE09)
+![NodeJS](https://img.shields.io/badge/Node.js-0a0a12?style=for-the-badge&logo=nodedotjs&logoColor=FCEE09)
+![Express](https://img.shields.io/badge/Express-0a0a12?style=for-the-badge&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-0a0a12?style=for-the-badge&logo=fastapi&logoColor=02D7F2)
+![Flask](https://img.shields.io/badge/Flask-0a0a12?style=for-the-badge&logo=flask&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-0a0a12?style=for-the-badge&logo=jsonwebtokens&logoColor=FF003C)
+![OpenCV](https://img.shields.io/badge/OpenCV-0a0a12?style=for-the-badge&logo=opencv&logoColor=02D7F2)
+
+**Data & Cloud**
+
+![Firebase](https://img.shields.io/badge/Firebase-0a0a12?style=for-the-badge&logo=firebase&logoColor=FCEE09)
+![Supabase](https://img.shields.io/badge/Supabase-0a0a12?style=for-the-badge&logo=supabase&logoColor=02D7F2)
+![Appwrite](https://img.shields.io/badge/Appwrite-0a0a12?style=for-the-badge&logo=appwrite&logoColor=FF003C)
+![MySQL](https://img.shields.io/badge/MySQL-0a0a12?style=for-the-badge&logo=mysql&logoColor=02D7F2)
+![SQLite](https://img.shields.io/badge/SQLite-0a0a12?style=for-the-badge&logo=sqlite&logoColor=02D7F2)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-0a0a12?style=for-the-badge&logo=cloudflare&logoColor=FCEE09)
+![Vercel](https://img.shields.io/badge/Vercel-0a0a12?style=for-the-badge&logo=vercel&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-0a0a12?style=for-the-badge&logo=git&logoColor=FF003C)
+![GitHub](https://img.shields.io/badge/GitHub-0a0a12?style=for-the-badge&logo=github&logoColor=white)
+![PNPM](https://img.shields.io/badge/pnpm-0a0a12?style=for-the-badge&logo=pnpm&logoColor=FCEE09)
+![Postman](https://img.shields.io/badge/Postman-0a0a12?style=for-the-badge&logo=postman&logoColor=FF003C)
+![Figma](https://img.shields.io/badge/Figma-0a0a12?style=for-the-badge&logo=figma&logoColor=FF003C)
+![Canva](https://img.shields.io/badge/Canva-0a0a12?style=for-the-badge&logo=canva&logoColor=02D7F2)
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=wz-tan&label=NETRUNNERS%20DETECTED&color=FF003C&style=for-the-badge" alt="wz-tan" />
+
+`// end of transmission //`
+
+</div>
