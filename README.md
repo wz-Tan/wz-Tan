@@ -67,7 +67,7 @@ Haskell          0 secs          ░░░░░░░░░░░░░░░�
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## `> INSTALLED_CYBERWARE` (Tech Stack)
+## `> CHROME-MAXXING` (Tech Stack)
 
 **Frontend**
 
@@ -124,6 +124,6 @@ Haskell          0 secs          ░░░░░░░░░░░░░░░�
 
 <img src="https://komarev.com/ghpvc/?username=wz-tan&label=NETRUNNERS%20DETECTED&color=FF003C&style=for-the-badge" alt="wz-tan" />
 
-`// end of transmission //`
+`// end of transmission - choom //`
 
 </div>
