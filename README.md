@@ -29,7 +29,7 @@ UPLINK:      Sunway University // Lancaster University (CS)
 STACK:       TypeScript + Go
 PRIMARY_ICE: TypeScript, Go
 SIDE_MODS:   JavaScript, Kotlin, Python, Dart, Move, C++
-LOADOUT:     Web // Mobile // Blockchain // CV
+LOADOUT:     Web // Mobile // PM
 STATUS:      [ONLINE] // jacked in
 ```
 
