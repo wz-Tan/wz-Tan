@@ -5,25 +5,39 @@
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0a0a12?style=for-the-badge&logo=linkedin&logoColor=02D7F2&labelColor=0a0a12&color=02D7F2)](https://linkedin.com/in/wen-zhe-tan)
 [![Email](https://img.shields.io/badge/COMMLINK-0a0a12?style=for-the-badge&logo=gmail&logoColor=FF003C&labelColor=0a0a12&color=FF003C)](mailto:wztan.dev@gmail.com)
 ![Status](https://img.shields.io/badge/STATUS-ONLINE-0a0a12?style=for-the-badge&labelColor=0a0a12&color=FCEE09)
+![Hackathons](https://img.shields.io/badge/HACKATHON_WINS-3-0a0a12?style=for-the-badge&labelColor=0a0a12&color=B026FF)
+
+[![TypeScript](https://img.shields.io/badge/TYPESCRIPT-0a0a12?style=for-the-badge&logo=typescript&logoColor=02D7F2&labelColor=0a0a12&color=02D7F2)](https://www.typescriptlang.org/)
+[![Go](https://img.shields.io/badge/GO-0a0a12?style=for-the-badge&logo=go&logoColor=FCEE09&labelColor=0a0a12&color=FCEE09)](https://go.dev/)
+
+<br/>
+
+<img src="./assets/boot.svg" alt="boot sequence" width="80%" />
 
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## `> SYSTEM_PROFILE.exe`
+<img src="./assets/h-profile.svg" width="100%" alt="SYSTEM_PROFILE" />
 
 ```yaml
+HANDLE:      wz-tan
 NAME:        Tan Wen Zhe
 CLASS:       Full-Stack Engineer
 RANK:        3x Hackathon Winner
 UPLINK:      Sunway University // Lancaster University (CS)
-PRIMARY_ICE: Typescript, Javascript, Golang
-STATUS:      [ONLINE] // geeked
+STACK:       TypeScript + Go
+PRIMARY_ICE: TypeScript, Go
+SIDE_MODS:   JavaScript, Kotlin, Python, Dart, Move, C++
+LOADOUT:     Web // Mobile // Blockchain // CV
+STATUS:      [ONLINE] // jacked in
 ```
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## `> ALL_TIME_NETRUN_LOG`
+<img src="./assets/h-log.svg" width="100%" alt="NETRUN_LOG" />
+
+**`> ALL_TIME`**
 
 <!--START_SECTION:WakaAllTime-->
 
@@ -44,7 +58,7 @@ Go                     17 hrs 49 mins  ▓░░░░░░░░░░░░�
 
 <!--END_SECTION:WakaAllTime-->
 
-## `> LAST_7_DAYS_ACTIVITY`
+**`> LAST_7_DAYS`**
 
 <!--START_SECTION:WakaWeekly-->
 
@@ -67,9 +81,9 @@ Haskell          0 secs          ░░░░░░░░░░░░░░░�
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## `> CHROME-MAXXING` (Tech Stack)
+<img src="./assets/h-ware.svg" width="100%" alt="CYBERWARE" />
 
-**Frontend**
+**`FRONTEND_IMPLANTS`**
 
 ![HTML5](https://img.shields.io/badge/HTML5-0a0a12?style=for-the-badge&logo=html5&logoColor=FF003C)
 ![CSS3](https://img.shields.io/badge/CSS3-0a0a12?style=for-the-badge&logo=css3&logoColor=02D7F2)
@@ -80,7 +94,7 @@ Haskell          0 secs          ░░░░░░░░░░░░░░░�
 ![Vite](https://img.shields.io/badge/Vite-0a0a12?style=for-the-badge&logo=vite&logoColor=FCEE09)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind-0a0a12?style=for-the-badge&logo=tailwindcss&logoColor=02D7F2)
 
-**Mobile**
+**`MOBILE_SYNAPSE`**
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-0a0a12?style=for-the-badge&logo=kotlin&logoColor=FF003C)
 ![Dart](https://img.shields.io/badge/Dart-0a0a12?style=for-the-badge&logo=dart&logoColor=02D7F2)
@@ -88,9 +102,10 @@ Haskell          0 secs          ░░░░░░░░░░░░░░░�
 ![React Native](https://img.shields.io/badge/React_Native-0a0a12?style=for-the-badge&logo=react&logoColor=02D7F2)
 ![Expo](https://img.shields.io/badge/Expo-0a0a12?style=for-the-badge&logo=expo&logoColor=white)
 
-**Backend & APIs**
+**`BACKEND_CORE`**
 
 ![Java](https://img.shields.io/badge/Java-0a0a12?style=for-the-badge&logo=openjdk&logoColor=FF003C)
+![Go](https://img.shields.io/badge/Go-0a0a12?style=for-the-badge&logo=go&logoColor=FCEE09)
 ![Python](https://img.shields.io/badge/Python-0a0a12?style=for-the-badge&logo=python&logoColor=FCEE09)
 ![NodeJS](https://img.shields.io/badge/Node.js-0a0a12?style=for-the-badge&logo=nodedotjs&logoColor=FCEE09)
 ![Express](https://img.shields.io/badge/Express-0a0a12?style=for-the-badge&logo=express&logoColor=white)
@@ -99,7 +114,7 @@ Haskell          0 secs          ░░░░░░░░░░░░░░░�
 ![JWT](https://img.shields.io/badge/JWT-0a0a12?style=for-the-badge&logo=jsonwebtokens&logoColor=FF003C)
 ![OpenCV](https://img.shields.io/badge/OpenCV-0a0a12?style=for-the-badge&logo=opencv&logoColor=02D7F2)
 
-**Data & Cloud**
+**`DATA_VAULTS_&_CLOUD`**
 
 ![Firebase](https://img.shields.io/badge/Firebase-0a0a12?style=for-the-badge&logo=firebase&logoColor=FCEE09)
 ![Supabase](https://img.shields.io/badge/Supabase-0a0a12?style=for-the-badge&logo=supabase&logoColor=02D7F2)
@@ -109,7 +124,7 @@ Haskell          0 secs          ░░░░░░░░░░░░░░░�
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-0a0a12?style=for-the-badge&logo=cloudflare&logoColor=FCEE09)
 ![Vercel](https://img.shields.io/badge/Vercel-0a0a12?style=for-the-badge&logo=vercel&logoColor=white)
 
-**Tools**
+**`FIELD_TOOLS`**
 
 ![Git](https://img.shields.io/badge/Git-0a0a12?style=for-the-badge&logo=git&logoColor=FF003C)
 ![GitHub](https://img.shields.io/badge/GitHub-0a0a12?style=for-the-badge&logo=github&logoColor=white)
@@ -120,10 +135,19 @@ Haskell          0 secs          ░░░░░░░░░░░░░░░�
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
+<img src="./assets/h-stats.svg" width="100%" alt="TELEMETRY" />
+
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=wz-tan&label=NETRUNNERS%20DETECTED&color=FF003C&style=for-the-badge" alt="wz-tan" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=wz-tan&show_icons=true&hide_border=false&bg_color=07050e&border_color=FF003C&title_color=FCEE09&icon_color=FF003C&text_color=02D7F2&text_bold=true&title=wz-tan%20//%20STATS" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wz-tan&layout=compact&bg_color=07050e&border_color=02D7F2&title_color=FCEE09&text_color=02D7F2&title=TOP_ICE" alt="Top languages" />
 
-`// end of transmission - choom //`
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=wz-tan&background=07050e&ring=FF003C&fire=FCEE09&currStreakNum=02D7F2&currStreakLabel=FCEE09&sideNums=02D7F2&sideLabels=FF003C&dates=B026FF&stroke=FF003C&border=FF003C" alt="Streak" />
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=wz-tan&label=NETRUNNERS%20DETECTED&color=FF003C&style=for-the-badge" alt="profile views" />
 
 </div>
+
+<img src="./assets/footer.svg" width="100%" alt="end of transmission" />
